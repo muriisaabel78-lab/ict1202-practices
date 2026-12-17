@@ -1,12 +1,14 @@
 #include <stdio.h>
 int main()
 {
-    int num1, num2, sum, diff, product, remainder, quotient;
+    int num1, num2, sum, diff, product, remainder;
+    float quotient;
+
     printf("ENTER FIRST NUMBER: ");
-    scanf("%d", num1);
+    scanf("%d", &num1);
 
     printf("ENTER SECOND NUMBER: ");
-    scanf("%d", num2);
+    scanf("%d", &num2);
 
     sum = num1 + num2;
     diff = num1 - num2;
