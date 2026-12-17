@@ -9,9 +9,9 @@ int main(void)
     scanf("%d", &kilograms);
     printf("ENTER CASH PAID: ");
     scanf("%d", &cash);
-    cost = kilograms * cash;
+    cost = kilograms * PRICE;
     change = cash - cost;
     printf("COST: %.1d", cost);
-    printf("CHANGE: %.1d", change);
+    printf("\nCHANGE: %.1d", change);
     return 0;
-}
+} 
