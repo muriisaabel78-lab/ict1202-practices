@@ -20,6 +20,6 @@ int main()
     printf("\nSUBTRACTION: %d - %d = %d", num1, num2, diff);
     printf("\nMULTIPLICATION: %d * %d = %d", num1, num2, product);
     printf("\nREMAINDER: %d %% %d = %d", num1, num2, remainder);
-    printf("\nQUOTIENT: %d / %d = %.2f", num1, num2, quotient);
+    printf("\nQUOTIENT: %d / %d = %.1f", num1, num2, quotient);
     return 0;
 }
